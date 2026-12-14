@@ -1,5 +1,7 @@
 # 🕵️‍♂️ UndercoverSpy – Política de Privacidade
 
+_Última atualização: 14 de dezembro de 2026_
+
 ---
 
 ## 1. Informações que não coletamos
@@ -8,7 +10,6 @@ O app **UndercoverSpy** **não coleta, armazena nem compartilha informações pe
 Todo o jogo acontece inteiramente no seu dispositivo.
 
 Nós **não**:
-- Rastreamos sua atividade fora do app  
 - Coletamos dados analíticos ou comportamentais  
 - Acessamos os contatos, a câmera ou o microfone do dispositivo  
 
@@ -30,28 +31,38 @@ Para mais informações, consulte a [Política de Privacidade do RevenueCat](htt
 
 ---
 
-## 4. Privacidade de crianças
+## 4. Nossos outros apps
+
+Na versão gratuita, os Ajustes podem mostrar uma pequena linha com **outro app nosso**. É um app nosso, não um anúncio:
+- O texto vem junto com as informações de compra que o UndercoverSpy já recebe do **RevenueCat**.
+- A imagem é carregada do nosso site no **GitHub Pages**. Como em qualquer página da web, o GitHub vê o endereço IP do seu dispositivo ao carregá-la.
+- Não há rede de anúncios, e nada sobre você é enviado.
+- Tocar na linha abre a **App Store**.
+
+---
+
+## 5. Privacidade de crianças
 
 O UndercoverSpy não coleta intencionalmente nenhuma informação pessoal de crianças menores de 13 anos.  
 Se você acredita que uma criança nos forneceu alguma informação, entre em contato conosco para que possamos removê-la imediatamente.
 
 ---
 
-## 5. Segurança dos dados
+## 6. Segurança dos dados
 
 Todos os dados do app (como configurações e preferências do jogo) ficam armazenados **localmente no seu dispositivo**.  
 Adotamos medidas razoáveis para proteger quaisquer dados não pessoais contra acesso não autorizado ou perda.
 
 ---
 
-## 6. Alterações nesta política
+## 7. Alterações nesta política
 
 Podemos atualizar esta Política de Privacidade periodicamente para refletir mudanças em nossas práticas ou por outros motivos operacionais, legais ou regulatórios.  
 A versão atualizada estará sempre disponível nesta página.
 
 ---
 
-## 7. Fale conosco
+## 8. Fale conosco
 
 Se tiver dúvidas ou preocupações sobre esta Política de Privacidade, entre em contato pelo e-mail:  
 📧 **undercoverspygame@gmail.com**

@@ -1,5 +1,7 @@
 # 🕵️‍♂️ UndercoverSpy – Política de privacidad
 
+_Última actualización: 14 de diciembre de 2026_
+
 ---
 
 ## 1. Información que no recopilamos
@@ -8,7 +10,6 @@ La app **UndercoverSpy** **no recopila, almacena ni comparte información person
 Todo el juego se desarrolla íntegramente en tu dispositivo.
 
 **No**:
-- Rastreamos tu actividad fuera de la app  
 - Recopilamos datos analíticos ni de comportamiento  
 - Accedemos a los contactos, la cámara ni el micrófono del dispositivo  
 
@@ -30,28 +31,38 @@ Para más información, consulta la [Política de privacidad de RevenueCat](http
 
 ---
 
-## 4. Privacidad de los menores
+## 4. Más de nosotros
+
+En la versión gratuita, Ajustes puede mostrar una pequeña fila con **otra app nuestra**. Es nuestra propia app, no un anuncio:
+- Su texto llega junto con la información de compra que UndercoverSpy ya recibe de **RevenueCat**.
+- Su imagen se carga desde nuestro sitio de **GitHub Pages**. Como con cualquier página web, GitHub ve la dirección IP de tu dispositivo al cargarla.
+- No hay ninguna red publicitaria, y no se envía nada sobre ti.
+- Al tocar la fila se abre el **App Store**.
+
+---
+
+## 5. Privacidad de los menores
 
 UndercoverSpy no recopila de forma consciente ninguna información personal de menores de 13 años.  
 Si crees que un menor nos ha proporcionado algún dato, ponte en contacto con nosotros para que podamos eliminarlo de inmediato.
 
 ---
 
-## 5. Seguridad de los datos
+## 6. Seguridad de los datos
 
 Todos los datos de la app (como los ajustes y preferencias del juego) se guardan **localmente en tu dispositivo**.  
 Tomamos medidas razonables para proteger cualquier dato no personal frente a accesos no autorizados o pérdidas.
 
 ---
 
-## 6. Cambios en esta política
+## 7. Cambios en esta política
 
 Podemos actualizar esta Política de privacidad periódicamente para reflejar cambios en nuestras prácticas o por otros motivos operativos, legales o normativos.  
 La versión actualizada estará siempre disponible en esta página.
 
 ---
 
-## 7. Contacto
+## 8. Contacto
 
 Si tienes alguna pregunta o duda sobre esta Política de privacidad, escríbenos a:  
 📧 **undercoverspygame@gmail.com**
